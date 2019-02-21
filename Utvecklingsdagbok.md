@@ -1,4 +1,13 @@
-# 2019-02-27
+# 2019-02-21
+
+### Vad har jag gjort idag?
+Jag har nöstan gjort klart loginsystemet med sessions samt lagt till lite css
+### Vad har du lärt dig/vad va svårt?
+Försökt göra sql databas för inlägg osv. Lite svårt när man inte helt 100% vet vad man ska ha i den.
+### Vad ska du göra nästa gång?
+Göra klart loginsystemet och påbörja inläggssidan.
+
+# 2019-02-7
 
 ### Vad har jag gjort idag?
 Jag har påbörjat projektet och påvörjat både er-diagram och sekvensdiagrammet
