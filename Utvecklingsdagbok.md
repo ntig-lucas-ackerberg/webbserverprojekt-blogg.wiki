@@ -1,3 +1,12 @@
+# 2019-02-28
+
+### Vad har jag gjort idag?
+Jag har fortfarande nästan gjort klart loginsystemet helt.
+### Vad har du lärt dig/vad va svårt?
+Fick inte gjort så mycket då Daniel eller budget-David hade en redovisning om TE-4 mestadels av lektionen.
+### Vad ska du göra nästa gång?
+Göra klart loginsystemet och påbörja inläggssidan.
+
 # 2019-02-21
 
 ### Vad har jag gjort idag?
