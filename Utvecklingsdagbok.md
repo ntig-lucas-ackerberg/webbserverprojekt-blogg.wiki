@@ -1,3 +1,22 @@
+# 2019-03-7
+
+### Vad har jag gjort idag?
+Jag har gjort klart postsystemet med att skapa inlägg/posts samt att visa dem på profilen.
+### Vad har du lärt dig/vad va svårt?
+Hade ett litet problem med sql som jag löste snabbt och hade en länk fel som tog lite fel att hitt
+### Vad ska du göra nästa gång?
+Göra klart edit och delete för postsystemet.
+
+# 2019-03-7
+
+### Vad har jag gjort idag?
+Jag har gjort klart loginsystemet och påbörjat postsystemet med att skapa inlägg/posts samt att visa dem på profilen.
+### Vad har du lärt dig/vad va svårt?
+Ingen idé att använda sig av grids på projektet då css bara förstör allt och lite till.
+### Vad ska du göra nästa gång?
+Göra klart show on profile och create med postsystemet.
+
+
 # 2019-02-28
 
 ### Vad har jag gjort idag?
