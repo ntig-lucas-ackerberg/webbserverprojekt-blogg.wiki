@@ -1,3 +1,12 @@
+# 2019-03-11
+
+### Vad har jag gjort idag?
+Gjort en css fix för att snygga till det lite och lägga allt i mitten
+### Vad har du lärt dig/vad va svårt?
+Detta var inge jättelång kondingssession så hann inte stöta på några större problem än mitt egna huvud.
+### Vad ska du göra nästa gång?
+Kvarstående mål för nästa gång. Göra klart edit och delete för postsystemet.
+
 # 2019-03-7
 
 ### Vad har jag gjort idag?
