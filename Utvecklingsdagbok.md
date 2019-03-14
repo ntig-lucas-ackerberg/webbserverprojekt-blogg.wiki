@@ -1,9 +1,18 @@
+# 2019-03-14
+
+### Vad har jag gjort idag?
+Fixat alla routes och allt fungerar som det skall på hemsidan. Har egentligen småfix kvar med error som kan och kommer komma upp samt bilder men i det stora hela så fungerar allt
+### Vad har du lärt dig/vad va svårt?
+Känns bara skönt att få börja med slutprojektet nästa vecka.
+### Vad ska du göra nästa gång?
+Småfixen om jag orkar med error samt bilder.
+
 # 2019-03-11
 
 ### Vad har jag gjort idag?
 Gjort en css fix för att snygga till det lite och lägga allt i mitten
 ### Vad har du lärt dig/vad va svårt?
-Detta var inge jättelång kondingssession så hann inte stöta på några större problem än mitt egna huvud.
+Detta var ingen jättelång kondingssession så hann inte stöta på några större problem än mitt egna huvud.
 ### Vad ska du göra nästa gång?
 Kvarstående mål för nästa gång. Göra klart edit och delete för postsystemet.
 
